@@ -1,0 +1,9 @@
+Model Desk
+Based on Vercel Chatbot (https://github.com/vercel/chatbot).
+Upstream copyright: Copyright 2024 Vercel, Inc.
+See VERCEL-LICENSE.txt for the upstream notice and LICENSE for the full license.
+
+Model Desk changes include app branding, module renames, demo-mode labeling,
+reply error handling, and retry behavior. Modified source files carry a notice.
+package.json was modified for Model Desk.
+
